@@ -1,0 +1,13 @@
+{
+  "rows": 5138,
+  "missing_values": {
+    "text": 0,
+    "headline": 0
+  },
+  "duplicate_rows": 0,
+  "duplicate_articles": 0,
+  "duplicate_headlines": 0,
+  "share_over_512_tokens": 0.4264305177111717,
+  "key_sentence_after_512": 0.04301284546516154,
+  "key_sentence_after_256": 0.08680420397041651
+}
