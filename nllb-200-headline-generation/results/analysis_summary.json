@@ -1,9 +1,0 @@
-{
-  "generated_vs_lead_rougeL": 0.6854558290753822,
-  "reference_vs_lead_rougeL": 0.4105640279494671,
-  "avg_words_generated": 12.663424124513618,
-  "avg_words_reference": 10.196498054474707,
-  "avg_words_lead_sentence": 17.54863813229572,
-  "suspicious_word_share": 0.00713973480984992,
-  "headlines_with_suspicious_word": 46
-}
