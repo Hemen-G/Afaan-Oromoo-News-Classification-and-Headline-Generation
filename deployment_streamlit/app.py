@@ -472,16 +472,18 @@ div.stButton > button:hover {
 /* RESULT BOXES */
 
 div[data-testid="stAlert"] {
-    background-color: #e2f5e9 !important;
-    border: 1px solid #9bd4b2 !important;
+    background-color: #E8F5EE !important;
+    border: 1px solid #A7D8BC !important;
+    border-radius: 12px !important;
 }
 
 div[data-testid="stAlert"] p,
 div[data-testid="stAlert"] span,
 div[data-testid="stAlert"] div {
-    color: #173b2b !important;
-    -webkit-text-fill-color: #173b2b !important;
+    color: #174B35 !important;
+    -webkit-text-fill-color: #174B35 !important;
 }
+
 
 /* METRICS */
 
