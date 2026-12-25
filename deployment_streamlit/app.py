@@ -1,5 +1,6 @@
 
 import streamlit as st
+import html
 import time
 import torch
 from huggingface_hub import login
@@ -469,19 +470,25 @@ div.stButton > button:hover {
     font-weight: 600 !important;
 }
 
-/* RESULT BOXES */
+/* CUSTOM ANALYSIS RESULT BOXES */
 
-div[data-testid="stAlert"] {
+.custom-result {
     background-color: #E8F5EE !important;
     border: 1px solid #A7D8BC !important;
     border-radius: 12px !important;
+    padding: 18px 22px !important;
+    margin: 12px 0 !important;
+    color: #174B35 !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    overflow-wrap: anywhere;
 }
 
-div[data-testid="stAlert"] p,
-div[data-testid="stAlert"] span,
-div[data-testid="stAlert"] div {
+.custom-result p {
     color: #174B35 !important;
     -webkit-text-fill-color: #174B35 !important;
+    margin: 0 !important;
 }
 
 
@@ -683,9 +690,12 @@ if st.session_state.page == "Home":
                         unsafe_allow_html=True
                     )
 
-                    st.success(
-                        f'{t["category"]}: '
-                        f'{classification_result["category"].title()}'
+                    st.markdown(
+                        f'<div class="custom-result">'
+                        f'{html.escape(t["category"])}: '
+                        f'{html.escape(classification_result["category"].title())}'
+                        f'</div>',
+                        unsafe_allow_html=True
                     )
 
                     st.metric(
@@ -723,8 +733,11 @@ if st.session_state.page == "Home":
                         unsafe_allow_html=True
                     )
 
-                    st.success(
-                        generated_headline
+                    st.markdown(
+                        f'<div class="custom-result">'
+                        f'{html.escape(generated_headline)}'
+                        f'</div>',
+                        unsafe_allow_html=True
                     )
 
                     st.subheader(t["generated"])
