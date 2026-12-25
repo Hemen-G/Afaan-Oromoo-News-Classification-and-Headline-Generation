@@ -2,7 +2,7 @@
 import streamlit as st
 import time
 import torch
-
+from huggingface_hub import login
 from classifier import load_classifier, classify_article
 from transformers import NllbTokenizer, AutoModelForSeq2SeqLM
 
@@ -10,7 +10,7 @@ from transformers import NllbTokenizer, AutoModelForSeq2SeqLM
 # =========================================================
 # MODEL SETTINGS
 # =========================================================
-
+login(token=st.secrets["HF_TOKEN"])
 GENERATOR_REPO = (
     "afaan-oromoo-nlp/"
     "afaan-oromoo-news-classifier-and-Headline-generator"
